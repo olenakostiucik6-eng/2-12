@@ -1,0 +1,94 @@
+
+.tf8-summary {
+  margin-top: 20px;
+}
+
+.tf8-progress {
+  height: 12px;
+  margin-top: 18px;
+  background: #26374b;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.tf8-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.tf8-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+  margin-bottom: 30px;
+}
+
+.tf8-column {
+  min-width: 0;
+  min-height: 240px;
+  padding: 12px;
+  background: #132033;
+  border: 1px solid #2b4058;
+  border-top: 4px solid #94a3b8;
+  border-radius: 16px;
+  color: #f1f5f9;
+}
+
+.tf8-column--todo {
+  border-top-color: #94a3b8;
+}
+
+.tf8-column--progress {
+  border-top-color: #38bdf8;
+}
+
+.tf8-column--done {
+  border-top-color: #22c55e;
+}
+
+.tf8-column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.tf8-column-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.tf8-column-header span {
+  background: #253b53;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.tf8-task {
+  min-width: 0;
+  margin-bottom: 12px;
+  cursor: grab;
+}
+
+.tf8-task:active {
+  cursor: grabbing;
+}
+
+.tf8-empty {
+  padding: 24px 10px;
+  color: #94a3b8;
+  text-align: center;
+  border: 1px dashed #40536b;
+  border-radius: 12px;
+}
+
+@media (max-width: 1100px) {
+  .tf8-board {
+    grid-template-columns: 1fr;
+  }
+}
